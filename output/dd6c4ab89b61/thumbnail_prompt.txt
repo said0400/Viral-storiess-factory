@@ -1,0 +1,5 @@
+mode: ai_full (محاولة 3: وصف المشهد بلا صور مرجعية)
+model: @cf/black-forest-labs/flux-2-klein-4b
+references: 0
+
+Professional YouTube thumbnail, 16:9 widescreen, dramatic cinematic composition. A woman in an elegant black off-shoulder dress stares directly into the camera with wide eyes and a stunned expression in warm, dramatic indoor lighting. A dimly lit classic interior hallway with warm ambient wall lamps and dramatic shadows. Strong contrast, vivid saturated colors, soft blurred background, shallow depth of field, a clear focal point following the rule of thirds, subtle vignette. Keep the lower fifth of the frame calm and uncluttered so a headline can be added later. Photorealistic. No text, no letters, no captions, no logos, no watermarks, no borders, no frames.
